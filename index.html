@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Excalibur Supervision – Politique de confidentialité / Privacy Policy</title>
+<style>
+  body { font: 16px/1.6 system-ui, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; color: #1d2733; }
+  h1 { font-size: 1.6rem; } h2 { font-size: 1.2rem; margin-top: 1.6rem; }
+  hr { margin: 3rem 0; }
+</style>
+</head>
+<body>
+
+<p><a href="#en">English version below</a></p>
+
+<h1>Excalibur Supervision – Politique de confidentialité</h1>
+<p><em>Dernière mise à jour : 8 décembre 2026</em></p>
+
+<h2>1. Présentation</h2>
+<p>Excalibur Supervision est une extension de navigateur qui affiche, sur une page de supervision, les tickets des plateformes ITSM (GLPI, Freshservice) dont l'utilisateur saisit l'adresse. Elle comprend aussi des thèmes visuels et des mini-jeux avec un classement.</p>
+
+<h2>2. Données traitées uniquement en local</h2>
+<ul>
+  <li><strong>Configuration</strong> : adresses des ITSM, couleurs, intervalles d'actualisation, thème, mode sombre, mode d'affichage. Ces données sont enregistrées dans le stockage local du navigateur (<code>chrome.storage.local</code>) et ne sont jamais transmises à l'éditeur.</li>
+  <li><strong>Tickets</strong> : l'extension lit directement la liste de tickets des ITSM configurés, avec la session de l'utilisateur, et l'affiche dans le navigateur. Le contenu des tickets (titres, noms de demandeurs, etc.) n'est ni enregistré durablement, ni transmis à l'éditeur ou à un tiers.</li>
+  <li><strong>Scores locaux</strong> et dernier trigramme saisi : conservés localement.</li>
+</ul>
+
+<h2>3. Données envoyées à des services externes</h2>
+<ul>
+  <li><strong>Classement des mini-jeux</strong> : à la fin d'une partie, si l'utilisateur valide son trigramme (3 caractères de son choix), le jeu, le trigramme, le score et le niveau sont envoyés à un service hébergé sur Cloudflare Workers, qui les enregistre dans un fichier public hébergé par GitHub. Le classement est visible de tous les utilisateurs. N'utilisez pas de données personnelles comme trigramme.</li>
+  <li><strong>Vérification de disponibilité</strong> : environ une fois par heure, l'extension lit un fichier public hébergé par GitHub pour vérifier qu'elle est autorisée à fonctionner. Aucune donnée de l'utilisateur n'est envoyée dans cette requête.</li>
+</ul>
+<p>Comme pour toute requête réseau, Cloudflare et GitHub reçoivent l'adresse IP de l'utilisateur. L'éditeur ne l'enregistre pas et ne l'exploite pas. Leurs politiques respectives s'appliquent : <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>, <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>.</p>
+
+<h2>4. Ce que nous ne faisons pas</h2>
+<ul>
+  <li>Aucune vente ni cession de données à des tiers.</li>
+  <li>Aucune publicité, aucun suivi de navigation, aucun outil d'analyse.</li>
+  <li>Aucune utilisation des données à des fins de crédit ou de prêt.</li>
+  <li>Aucun accès aux sites autres que les ITSM ajoutés par l'utilisateur, qui accorde chaque accès explicitement.</li>
+</ul>
+
+<h2>5. Permissions</h2>
+<p>L'accès aux sites ITSM est demandé en permission optionnelle, site par site. La permission « scripting » sert uniquement à supprimer d'anciens scripts d'une version précédente.</p>
+
+<h2>6. Conservation et suppression</h2>
+<p>Les données locales sont supprimées en désinstallant l'extension. Pour faire retirer une entrée du classement public, écrivez à l'adresse ci-dessous.</p>
+
+<h2>7. Contact</h2>
+<p><a href="mailto:unreaz@gmail.com">unreaz@gmail.com</a></p>
+
+<hr id="en">
+
+<h1>Excalibur Supervision – Privacy Policy</h1>
+<p><em>Last updated: December 8, 2026</em></p>
+
+<h2>1. Overview</h2>
+<p>Excalibur Supervision is a browser extension that displays, on a monitoring page, tickets from ITSM platforms (GLPI, Freshservice) whose addresses the user enters. It also includes visual themes and mini-games with a leaderboard.</p>
+
+<h2>2. Data processed locally only</h2>
+<ul>
+  <li><strong>Settings</strong>: ITSM addresses, colors, refresh intervals, theme, dark mode, display mode. They are stored in the browser's local storage (<code>chrome.storage.local</code>) and are never sent to the publisher.</li>
+  <li><strong>Tickets</strong>: the extension reads the ticket list directly from the configured ITSM platforms, using the user's own session, and displays it in the browser. Ticket content (titles, requester names, etc.) is neither stored permanently nor sent to the publisher or any third party.</li>
+  <li><strong>Local scores</strong> and the last entered initials are kept locally.</li>
+</ul>
+
+<h2>3. Data sent to external services</h2>
+<ul>
+  <li><strong>Mini-game leaderboard</strong>: at the end of a game, if the user confirms their initials (3 characters of their choice), the game, initials, score and level are sent to a service hosted on Cloudflare Workers, which stores them in a public file hosted by GitHub. The leaderboard is visible to all users. Do not use personal data as initials.</li>
+  <li><strong>Availability check</strong>: about once an hour, the extension reads a public file hosted by GitHub to confirm it is allowed to run. No user data is sent in this request.</li>
+</ul>
+<p>As with any network request, Cloudflare and GitHub receive the user's IP address. The publisher neither records nor uses it. Their own policies apply: <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>, <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>.</p>
+
+<h2>4. What we do not do</h2>
+<ul>
+  <li>No selling or transfer of data to third parties.</li>
+  <li>No advertising, no browsing tracking, no analytics.</li>
+  <li>No use of data for credit or lending purposes.</li>
+  <li>No access to any site other than the ITSM platforms added by the user, who grants each access explicitly.</li>
+</ul>
+
+<h2>5. Permissions</h2>
+<p>Access to ITSM sites is requested as an optional permission, site by site. The "scripting" permission is only used to remove legacy scripts from a previous version.</p>
+
+<h2>6. Retention and deletion</h2>
+<p>Local data is removed when the extension is uninstalled. To have an entry removed from the public leaderboard, write to the address below.</p>
+
+<h2>7. Contact</h2>
+<p><a href="mailto:unreaz@gmail.com">unreaz@gmail.com</a></p>
+
+</body>
+</html>
